@@ -300,6 +300,18 @@ a:focus-visible {
 	border-top: 1px solid var(--line);
 }
 
+.services-section {
+	border-top: 0;
+}
+
+.services-section .service-grid {
+	border-top: 0;
+}
+
+.services-section .service-grid article + article {
+	border-left: 0;
+}
+
 .section-heading {
 	margin-bottom: 36px;
 }
@@ -401,6 +413,7 @@ a:focus-visible {
 	display: grid;
 	grid-template-columns: 0.9fr 1.1fr;
 	gap: clamp(40px, 8vw, 100px);
+	border-top: 0;
 }
 
 .about-intro h2 {
