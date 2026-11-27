@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../layout/BaseLayout.astro';
+import About from '../components/home/sections/about.astro';
+---
+
+<BaseLayout
+	title="About PixelWorks — Independent Digital Design Studio"
+	description="Meet PixelWorks, a small digital design studio creating thoughtful logos, posters, and websites."
+>
+	<About />
+
+	<section class="section about-process">
+		<div class="section-heading">
+			<p class="eyebrow">How we work</p>
+			<h2>Clear process.<br />Thoughtful design.</h2>
+		</div>
+		<div class="service-grid">
+			<article>
+				<span>01</span>
+				<h3>Listen</h3>
+				<p>We start by understanding your goals, audience, and what makes your business yours.</p>
+			</article>
+			<article>
+				<span>02</span>
+				<h3>Design</h3>
+				<p>We explore ideas, share the thinking, and shape the strongest direction together.</p>
+			</article>
+			<article>
+				<span>03</span>
+				<h3>Deliver</h3>
+				<p>You receive polished, ready-to-use design files and a clear handoff for what comes next.</p>
+			</article>
+		</div>
+		<a class="button button-primary" href="/#contact">Start a project</a>
+	</section>
+</BaseLayout>

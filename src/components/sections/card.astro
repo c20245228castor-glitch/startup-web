@@ -1,0 +1,14 @@
+---
+interface Props {
+	title: string;
+	image: string;
+	alt: string;
+}
+
+const { title, image, alt } = Astro.props;
+---
+
+<article class="portfolio-card">
+	<img class="portfolio-image" src={image} alt={alt} loading="lazy" />
+	<h3>{title}</h3>
+</article>
